@@ -1,0 +1,19 @@
+name: Task
+description: Propose a new task
+labels: ["type:task"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: What needs to be done?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] User can...
+        - [ ] System does...
+    validations:
+      required: true
