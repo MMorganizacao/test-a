@@ -1,0 +1,19 @@
+name: Feature request
+description: Propose a new capability
+labels: ["type:feature"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why is this needed?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] User can...
+        - [ ] System does...
+    validations:
+      required: true
